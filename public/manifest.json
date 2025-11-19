@@ -1,0 +1,16 @@
+{
+  "name": "Agence Location Auto",
+  "short_name": "Agence Location Auto",
+  "description": "Agence Location Auto - AI Generated Website",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#3B82F6",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
